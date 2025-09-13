@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<title>Conic Sections Grapher — v3</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/jsxgraph@1.4.3/distrib/jsxgraphcore.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <h2>Conic Sections Grapher (Desmos-like)</h2>
+  <div class="topbar">
+    <div class="tabs" role="tablist" aria-label="Conic Types">
+      <button class="tab active" data-shape="circle">Circle</button>
+      <button class="tab" data-shape="parabola">Parabola</button>
+      <button class="tab" data-shape="ellipse">Ellipse</button>
+      <button class="tab" data-shape="hyperbola">Hyperbola</button>
+    </div>
+    <div class="actions">
+      <button id="addConicBtn">➕ Add Conic</button>
+      <button id="clearBtn">🧹 Clear</button>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="sidebar">
+      <div id="paramPanel" class="panel"></div>
+      <p class="hint">Create a conic, then click <strong>Add Conic</strong>. Each conic appears as a card you can expand, edit, color, or remove. The board auto-updates and auto-zooms.</p>
+      <div id="conicList" class="conic-list"></div>
+    </div>
+
+    <div class="viewer">
+      <div id="board" class="board"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
